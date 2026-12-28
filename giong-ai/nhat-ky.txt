@@ -1,2 +1,20 @@
-trang hoc tieng Viet: 36 câu · cần tạo 0 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Không còn câu nào cần tạo.
+trang hoc tieng Viet: 50 câu · cần tạo 14 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 1.2 giây; backend=onnx
+  pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
+1/14 Ngọc Huyền 0.65s -19dB | Chào anh!
+2/14 Ngọc Huyền 0.60s -19dB | Chào chị!
+3/14 Ngọc Huyền 0.57s -19dB | Chào em!
+4/14 Ngọc Huyền 0.96s -19dB | Cháu chào cô ạ!
+5/14 Ngọc Huyền 0.96s -19dB | Cháu chào bác ạ!
+6/14 Ngọc Huyền 1.28s -18dB | Con mời mẹ ăn cơm ạ.
+7/14 Ngọc Huyền 0.74s -19dB | Ngon quá ạ!
+8/14 Ngọc Huyền 0.91s -18dB | Con cảm ơn mẹ.
+9/14 Ngọc Huyền 1.27s -18dB | Cho tôi một bát phở bò.
+10/14 Ngọc Huyền 0.74s -18dB | Không hành nhé.
+11/14 Ngọc Huyền 0.76s -19dB | Tính tiền nhé!
+12/14 Ngọc Huyền 1.10s -18dB | Cái này bao nhiêu tiền?
+13/14 Ngọc Huyền 0.71s -20dB | Đắt quá!
+14/14 Ngọc Huyền 0.96s -18dB | Bớt cho tôi đi!
+Lần này: Hải Đăng 0, Ngọc Huyền 14.
