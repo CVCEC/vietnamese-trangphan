@@ -1,2 +1,1 @@
-TAO_LAI=1
 TEN_GOC=trang hoc tieng Viet
