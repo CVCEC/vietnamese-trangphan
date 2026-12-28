@@ -1,0 +1,42 @@
+trang hoc tieng Viet: 36 câu · cần tạo 36 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 12.8 giây; backend=onnx
+  pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
+1/36 Ngọc Huyền 0.61s -19dB | cà phê
+2/36 Ngọc Huyền 0.60s -19dB | nâu đá
+3/36 Ngọc Huyền 0.58s -19dB | cảm ơn
+4/36 Ngọc Huyền 0.69s -19dB | nem cuốn
+5/36 Ngọc Huyền 0.69s -19dB | rau thơm
+6/36 Ngọc Huyền 1.44s -18dB | nước chấm
+7/36 Ngọc Huyền 0.62s -19dB | bao nhiêu?
+8/36 Ngọc Huyền 0.70s -19dB | đắt quá
+9/36 Ngọc Huyền 0.42s -18dB | chợ
+10/36 Ngọc Huyền 0.58s -20dB | phở bò
+11/36 Ngọc Huyền 0.61s -19dB | cho tôi
+12/36 Ngọc Huyền 0.69s -19dB | ngon quá
+13/36 Ngọc Huyền 0.58s -19dB | quán ăn
+14/36 Ngọc Huyền 0.56s -19dB | đầu bếp
+15/36 Ngọc Huyền 0.61s -19dB | thực đơn
+16/36 Ngọc Huyền 0.60s -19dB | bánh mì
+17/36 Ngọc Huyền 0.41s -18dB | trứng
+18/36 Ngọc Huyền 0.63s -19dB | không cay
+19/36 Ngọc Huyền 0.63s -19dB | cơm tấm
+20/36 Ngọc Huyền 0.67s -19dB | sườn nướng
+21/36 Ngọc Huyền 0.64s -19dB | thêm cơm
+22/36 Ngọc Huyền 0.48s -19dB | chè
+23/36 Ngọc Huyền 0.39s -17dB | ngọt
+24/36 Ngọc Huyền 0.44s -19dB | đá
+25/36 Ngọc Huyền 0.63s -19dB | mời bố
+26/36 Ngọc Huyền 0.59s -19dB | mời mẹ
+27/36 Ngọc Huyền 0.65s -19dB | ăn cơm
+28/36 Ngọc Huyền 0.56s -19dB | chúc mừng
+29/36 Ngọc Huyền 0.59s -19dB | món này
+30/36 Ngọc Huyền 0.54s -19dB | của tôi
+31/36 Ngọc Huyền 0.45s -19dB | ma
+32/36 Ngọc Huyền 0.42s -19dB | mà
+33/36 Ngọc Huyền 0.45s -19dB | mã
+34/36 Ngọc Huyền 0.42s -18dB | mả
+35/36 Ngọc Huyền 0.48s -19dB | má
+36/36 Ngọc Huyền 0.40s -19dB | mạ
+Lần này: Hải Đăng 0, Ngọc Huyền 36.
